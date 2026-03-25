@@ -1,3 +1,4 @@
+SignGPT = An AI-powered web application that converts sign language gestures into meaningful text and interactive AI avatars responses.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
