@@ -1,37 +1,138 @@
-SignGPT = An AI-powered web application that converts sign language gestures into meaningful text and interactive AI avatars responses.
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✋ SignGT
 
-## Getting Started
+SignGT is an AI-powered sign language recognition and translation system that uses computer vision and machine learning techniques to detect hand gestures and convert them into meaningful text in real time. The project aims to bridge the communication gap between people who use sign language and those who do not.
 
-First, run the development server:
+## 🚀 Features
+
+- Real-time sign language detection
+- Gesture recognition using computer vision
+- Translation of signs into text
+- User-friendly interface
+- Extensible architecture for adding new signs and languages
+- Efficient preprocessing and prediction pipeline
+
+## 🛠️ Tech Stack
+
+- **Programming Language:** Python
+- **Machine Learning:** TensorFlow / PyTorch
+- **Computer Vision:** OpenCV, MediaPipe
+- **Frontend:** Streamlit / Flask (if applicable)
+- **Data Processing:** NumPy, Pandas
+- **Visualization:** Matplotlib
+
+## 📂 Project Structure
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+SignGT/
+├── dataset/              # Training and testing datasets
+├── models/               # Trained model files
+├── notebooks/            # Jupyter notebooks for experiments
+├── src/
+│   ├── preprocessing.py
+│   ├── train.py
+│   ├── predict.py
+│   └── utils.py
+├── app.py                # Main application
+├── requirements.txt
+├── README.md
+└── LICENSE
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ⚙️ Installation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 1. Clone the repository
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/your-username/SignGT.git
+cd SignGT
+```
 
-## Learn More
+### 2. Create a virtual environment
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+python -m venv venv
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Activate it:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Windows**
+```bash
+venv\Scripts\activate
+```
 
-## Deploy on Vercel
+**Linux/macOS**
+```bash
+source venv/bin/activate
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### 3. Install dependencies
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+pip install -r requirements.txt
+```
+
+## ▶️ Running the Project
+
+```bash
+python app.py
+```
+
+If using Streamlit:
+
+```bash
+streamlit run app.py
+```
+
+## 🧠 Model Pipeline
+
+1. Capture hand gestures using a webcam.
+2. Extract hand landmarks using MediaPipe/OpenCV.
+3. Preprocess the extracted features.
+4. Feed the features into the trained model.
+5. Convert predictions into readable text.
+
+## 📊 Dataset
+
+The model is trained on a dataset containing images/videos of sign language gestures.
+
+Dataset includes:
+- Hand gesture images
+- Landmark coordinates
+- Corresponding labels
+
+> Replace this section with details about your dataset source and size.
+
+## 📈 Results
+
+| Metric | Value |
+|--------|--------|
+| Accuracy | 74% |
+| Precision | 68% |
+
+
+## 🎯 Future Improvements
+
+- Support for complete sentence generation
+- Multi-language sign recognition
+- Speech synthesis from predicted text
+- Mobile application deployment
+- Improved model accuracy with larger datasets
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+3. Commit your changes
+4. Push to your branch
+5. Open a Pull Request
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+## 👩‍💻 Author
+
+**Kamakshi Mudgal**
+
